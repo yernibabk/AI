@@ -20,4 +20,18 @@ test comments
 First_name = "Yernibabu"
 print("FirstName : " + First_name)
 
-print()
+print(f"Hi {First_name}")
+
+sentence = "Hi {} {}"
+last_name = "Kommoju"
+print(sentence.format(First_name, last_name))
+
+age = input("Enter your age:")
+print(age)
+
+#Ask the user how many days until their birthday and print an approx number of weeks untill their
+# birthday
+
+days = int(input("How many days until your birthday? "))
+print(round(days/7, 2))
+
